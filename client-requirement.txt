@@ -1,0 +1,426 @@
+# Build a Modern Hackathon Storytelling Website for MetaMate
+
+## Project Objective
+
+Create a modern, premium, interactive storytelling website that showcases our team's journey in building MetaMate.
+
+This should NOT look like a conventional hackathon presentation, PPT converted into a website, or a generic company portfolio.
+
+The website should communicate:
+- Why we chose this problem.
+- How we understood the real-world business problem.
+- What market research and competitor analysis we performed.
+- How we identified an opportunity.
+- How we translated our understanding into an engineering solution.
+- What we actually implemented and what we envision next.
+
+**Important concept:** MetaMate is itself an AI product demonstration agent. We will provide this website's URL to MetaMate, and MetaMate will use it as the product/content it needs to present to judges during a live video call.
+
+Therefore, the website must be visually engaging for humans AND structured, understandable and easy to navigate for an AI browser agent.
+
+---
+
+# Website Structure
+
+Build four main pages with consistent navigation and visual identity.
+
+## PAGE 1 — HOME: The Thinking Behind the Build
+
+**Purpose:** Introduce the journey and create curiosity.
+
+This page should make visitors understand that our team didn't immediately start coding when the hackathon problem was introduced. We started by questioning the problem itself.
+
+### Hero Section
+
+Main headline:
+
+"We Didn't Start With an Idea. We Started With a Question."
+
+Supporting text:
+
+"When the hackathon challenge was introduced, our first instinct wasn't to start building. We wanted to understand why this problem exists, who experiences it, and whether existing solutions truly solve it."
+
+Primary CTA: Explore Our Journey
+
+Secondary CTA: Discover MetaMate
+
+### Section 2 — The First Question
+
+Display a large, visually prominent question:
+
+"Why does this problem exist?"
+
+Supporting content:
+
+Before thinking about features or technology, we wanted to understand the reason behind the challenge. What business problem are we solving? Who experiences it? Why does it matter?
+
+Use an editorial layout with large typography and minimal supporting text.
+
+### Section 3 — Our Thought Process
+
+Show our journey as a horizontal or vertical interactive timeline.
+
+1. QUESTION — Why was this problem selected?
+2. INVESTIGATE — Who needs this solution?
+3. RESEARCH — What solutions already exist?
+4. ANALYSE — What are competitors doing?
+5. IDENTIFY — What opportunities are still unexplored?
+6. DESIGN — How can we solve the problem differently?
+7. BUILD — How can we translate our understanding into a feasible implementation?
+
+Each step should have a short description and link to the relevant detailed page.
+
+### Section 4 — The Big Question
+
+"Existing solutions already automate product demonstrations. So why build another one?"
+
+Explain briefly that we investigated existing AI demo platforms and explored their workflows to understand the actual problem and potential opportunities.
+
+### Section 5 — Introducing MetaMate
+
+Headline:
+
+"An AI Demo Agent That Knows When to Bring a Human In."
+
+Supporting text:
+
+MetaMate is designed to demonstrate real software products through live video calls, interact with prospects and bring the right team member into the conversation whenever human expertise is needed.
+
+Slogan:
+
+"Your demo's best teammate."
+
+CTA: Explore Our Solution.
+
+### Section 6 — Closing
+
+"We didn't just build features. We explored a problem, challenged existing approaches and turned our understanding into an engineering direction."
+
+CTA: See What We Built.
+
+---
+
+## PAGE 2 — THE INVESTIGATION: Understanding the Real Problem
+
+**Purpose:** Show our research, business understanding and competitor investigation.
+
+This page should feel like an interactive research and investigation workspace.
+
+### Section 1 — Understanding the Business Need
+
+Headline:
+
+"Who Actually Needs This?"
+
+Explain that we wanted to understand which businesses experience the problem and who benefits from solving it.
+
+Show the following potential user groups:
+
+- SaaS companies that frequently demonstrate their products.
+- B2B software companies with complex product offerings.
+- Sales teams handling repeated product demonstrations.
+- Enterprise businesses requiring technical product walkthroughs.
+- Prospects who want to explore products without waiting for appointments.
+
+For each, explain the relevant business scenario.
+
+### Section 2 — Understanding the Existing Experience
+
+Show the traditional product demo journey:
+
+Website Visit → Demo Request → Scheduling → Waiting → Sales Representative Joins → Product Walkthrough → Follow-up.
+
+Highlight the friction points:
+
+- Dependence on sales team availability.
+- Delayed product exploration.
+- Repetitive demonstrations.
+- Difficulty handling questions outside the presenter's expertise.
+- Limited structured feedback reaching product teams.
+
+### Section 3 — Existing Market Solutions
+
+Introduce the competitor products we explored:
+
+- Karumi
+- Supersonik
+- Rep
+- Demu
+- Naoma
+
+Create individual competitor cards with:
+- Product name.
+- What the product offers.
+- How its demo workflow operates.
+- What we learned from exploring it.
+
+Do not invent competitor capabilities or claim that a feature is missing without evidence. Keep research findings clearly distinguished from our hypotheses.
+
+### Section 4 — Reverse Engineering Their Workflows
+
+Create an interactive workflow comparison.
+
+Explore the following dimensions:
+
+- How a prospect initiates a demo.
+- How the AI joins a call.
+- How the product is explored.
+- How the AI navigates the application.
+- How questions are handled.
+- How human intervention is handled, where applicable.
+
+The purpose is to show that we studied workflows instead of merely collecting competitor feature lists.
+
+### Section 5 — Identifying the Opportunity
+
+Headline:
+
+"We Weren't Looking for Another AI Presenter. We Were Looking for a Better Collaboration Model."
+
+Explain our hypothesis:
+
+AI can automate repetitive product demonstrations, but human expertise remains valuable for complex questions, business decisions, custom requirements and unusual scenarios.
+
+This led us towards a human + AI collaborative demonstration experience.
+
+---
+
+## PAGE 3 — THE SOLUTION: Introducing MetaMate
+
+**Purpose:** Explain the product vision, user journey and technical direction.
+
+### Section 1 — Product Introduction
+
+Headline:
+
+"Meet MetaMate. Your Demo's Best Teammate."
+
+MetaMate is an AI product demonstration agent that joins live video calls, shares its screen, navigates real software applications and presents personalized product walkthroughs.
+
+It can also invite a relevant human team member into the same call when additional expertise is needed.
+
+### Section 2 — How MetaMate Works
+
+Present the complete conceptual workflow:
+
+1. A prospect requests a product demonstration.
+2. MetaMate receives the product URL and relevant configuration.
+3. MetaMate prepares its understanding of the product.
+4. A live video call is initiated.
+5. MetaMate joins the call.
+6. It shares its screen and navigates the actual application.
+7. It answers questions conversationally.
+8. If human expertise is needed, it identifies the need and initiates a team-member invitation.
+9. The team member joins the same call.
+10. The demonstration continues collaboratively.
+
+### Section 3 — Core Capabilities
+
+Create visually distinct feature sections:
+
+- Live video conferencing using LiveKit.
+- AI-led product demonstrations.
+- Screen sharing.
+- Browser navigation and product exploration.
+- Secure product access.
+- Conversational interaction.
+- Human participant invitation.
+- Calendar integration.
+- Post-demo analytics (future capability).
+
+Clearly distinguish implemented capabilities from planned capabilities.
+
+### Section 4 — Architecture and Engineering
+
+Show a clean technical architecture diagram.
+
+Potential components:
+
+- Frontend / Demo Console.
+- LiveKit video infrastructure.
+- Python-based AI agent.
+- Browser automation.
+- Product context and exploration.
+- Calendar integration.
+- Human participant orchestration.
+- Analytics and reporting.
+
+Do not represent proposed integrations as implemented integrations.
+
+### Section 5 — The Human + AI Difference
+
+Show a visual comparison:
+
+Traditional Demo: Human-led.
+
+Autonomous AI Demo: AI-led.
+
+MetaMate: AI-led with human collaboration.
+
+Emphasize that MetaMate is designed to complement people, not simply replace them.
+
+---
+
+## PAGE 4 — THE BUILD: Engineering, Experiments and What's Next
+
+**Purpose:** Demonstrate our team's actual engineering efforts and technical honesty.
+
+### Section 1 — From Concept to Engineering
+
+Headline:
+
+"Understanding the Problem Was Only the Beginning."
+
+Explain how we divided the product vision into smaller features, analysed real-world scenarios and evaluated technical feasibility.
+
+### Section 2 — Breaking Down the Features
+
+Show a feature-to-engineering mapping:
+
+- Live video calls → LiveKit.
+- AI participation → Python-based agent.
+- Product navigation → Browser automation.
+- Screen sharing → LiveKit and browser integration.
+- Human handoff → Participant invitation and orchestration.
+- Scheduling → Calendar integration.
+- Analytics → Conversation analysis and reporting.
+
+### Section 3 — Real-World Challenges We Considered
+
+Show engineering questions such as:
+
+- How can an AI navigate an unfamiliar product?
+- How should authentication be handled securely?
+- What happens when browser navigation fails?
+- How does the AI know when it needs human assistance?
+- How can a person join an ongoing video call?
+- How do we avoid interrupting the demo experience?
+- How should meeting context be retained?
+
+Explain the possible approaches and trade-offs without claiming all challenges are solved.
+
+### Section 4 — What We Have Built
+
+Create a working implementation showcase.
+
+Use screenshots, architecture diagrams, short clips or live application links where available.
+
+Separate the work into:
+
+1. Implemented and working.
+2. Partially implemented / experimental.
+3. Planned / future scope.
+
+Do not fabricate screenshots, implementation status, performance metrics or completed integrations.
+
+### Section 5 — What's Next?
+
+Show our future direction:
+
+- Zero-setup product exploration from a URL.
+- More reliable autonomous browser navigation.
+- Intelligent human handoff.
+- Calendar-based team-member assignment.
+- Demo conversation analytics.
+- Product feedback intelligence.
+- Improved security and session management.
+
+### Section 6 — Final Message
+
+"We started with a question. We investigated the problem. We challenged existing approaches. We explored the engineering possibilities. And we built the foundation of MetaMate."
+
+"Not just an AI that demonstrates a product. An AI that knows when the conversation needs a human."
+
+---
+
+# Design Direction
+
+Create a visually distinctive, premium technology storytelling experience.
+
+### Visual Identity
+
+- Theme: Dark editorial + modern SaaS.
+- Primary background: #101116.
+- Secondary background: #181923.
+- Primary accent: #9B87F5.
+- Secondary accent: #70A9FF.
+- Text: #F4F3F8.
+- Muted text: #A4A4B5.
+- Typography: Inter or Manrope.
+
+### UI Characteristics
+
+- Large editorial headlines.
+- Spacious layouts.
+- Smooth scrolling.
+- Subtle animations and transitions.
+- Interactive timelines.
+- Modern diagrams.
+- Minimal navigation.
+- Beautiful section transitions.
+- Thoughtful hover effects.
+- Consistent spacing and typography.
+- Responsive desktop and mobile layouts.
+
+Avoid:
+- Generic PowerPoint-style layouts.
+- Excessive gradients.
+- Unnecessary floating cards.
+- Repetitive feature grids.
+- Long paragraphs.
+- Stock-photo-heavy sections.
+- Generic AI-generated illustrations that add no information.
+
+Use actual diagrams and meaningful visual storytelling wherever possible.
+
+# Important: Design for MetaMate as the Presenter
+
+This is a critical requirement.
+
+The website will be provided as a URL to our MetaMate AI agent, which will explore and present the content during a live video call.
+
+Therefore:
+
+1. Every page must have a clear heading and semantic structure.
+2. Important information must be available as actual webpage text, not embedded only in images.
+3. Use meaningful section IDs and navigation labels.
+4. Maintain a logical reading order.
+5. Avoid essential information being accessible only through hover interactions.
+6. Make the navigation simple for browser automation.
+7. Provide clear page titles and descriptions.
+8. Keep all key content accessible through normal browser navigation.
+9. Make the site understandable even if animations are disabled.
+10. Ensure the AI can navigate between pages without getting lost.
+
+# Final Deliverable
+
+Build a complete four-page website, not just a landing page mockup.
+
+The homepage should establish the story and guide visitors through the journey.
+
+The other three pages should provide the complete research, solution and engineering details.
+
+The overall experience should feel like an interactive product investigation that MetaMate can autonomously present to a live audience.
+
+The final result should make judges think:
+
+"This team didn't just rush into building an AI product. They understood the problem, investigated the market, challenged existing approaches and translated their thinking into an engineering solution."
+:::My recommendation for the actual implementation
+Use this navigation:
+METAMATE
+(Our journey)
+01. Home
+
+The thinking behind the build
+
+02. Investigation
+
+Research and market discovery
+
+03. The Solution
+
+MetaMate product vision
+
+04. The Build
+
+Engineering and implementation
